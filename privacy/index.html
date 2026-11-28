@@ -4,59 +4,65 @@
 <h1>Privacy Policy</h1>
 <p class="meta">Mascot Hero · Last updated: 28 November 2026</p>
 
-<h2>1. Who is responsible</h2>
-<p><strong>Controller:</strong> Vladimir Kirieiev, a private individual (no company), Germany.<br>
-Contact for data protection: <a href="mailto:krv.name@gmail.com">krv.name@gmail.com</a></p>
-
-<h2>2. In short</h2>
+<h2>1. In short</h2>
 <ul>
-<li>Mascot Hero is a desktop assistant that <strong>runs on the user's own Mac</strong>.</li>
-<li>The bank account connection is currently used <strong>only privately</strong>, by the developer, on his own accounts, for personal use and evaluation. It is not offered to other people.</li>
-<li>Bank data is fetched <strong>read-only</strong>, only with the account holder's consent given at the bank, and is <strong>stored locally on the Mac</strong>. It is not sent to a server of ours.</li>
-<li>To prepare spending reports, only <strong>amounts and categories</strong> are sent to the AI model, without IBANs and without names.</li>
+<li><strong>Mascot Hero is a local app for the Mac.</strong> It runs on your computer, not on our servers.</li>
+<li><strong>Bank data</strong> comes through <strong>Enable Banking</strong> (account information, read-only), only after you give your consent at your bank, and is <strong>stored only on your Mac</strong>.</li>
+<li><strong>Nothing reaches servers of ours.</strong> We do not receive your bank data, your bank credentials or your Enable Banking key.</li>
+<li>For reports, only <strong>amounts and categories</strong> (with currency and date) are sent to the AI model you use, <strong>without IBANs and without names</strong>.</li>
 <li>No analytics, no advertising, no selling of data.</li>
 </ul>
 
-<h2>3. Bank account information (open banking)</h2>
-<p>Mascot Hero connects to bank accounts through <strong>Enable Banking Oy</strong> (Finland), a licensed account information service provider supervised by the Finnish Financial Supervisory Authority. Only <em>account information</em> (AIS) is used: Mascot Hero cannot make payments or change anything in the account.</p>
+<h2>2. Who does what</h2>
+<p><strong>Developer of the software:</strong> Vladimir Kirieiev, a private individual (no company), Germany. Contact: <a href="mailto:krv.name@gmail.com">krv.name@gmail.com</a>.</p>
+<p>Mascot Hero connects to banks with <strong>your own Enable Banking application and key</strong>: you register a free application with Enable Banking (restricted mode, your own accounts only) and enter its key in Mascot Hero on your Mac. Your bank data then flows from your bank, through Enable Banking, directly to your Mac.</p>
 <ul>
-<li><strong>Consent.</strong> Access starts only after the account holder signs in at their own bank and confirms the consent there. The consent is limited in time (usually 180 days) and can be withdrawn at any time at the bank or at Enable Banking.</li>
-<li><strong>What is retrieved:</strong> the list of accounts, balances and transactions (date, amount, currency, booking text, counterparty name and IBAN as provided by the bank).</li>
-<li><strong>Where it is stored:</strong> in the app's data folder on the Mac. Enable Banking processes the data to provide its service under its own privacy policy (<a href="https://enablebanking.com/">enablebanking.com</a>).</li>
-<li><strong>Purpose:</strong> showing balances and transactions to the account holder and preparing spending overviews for them.</li>
-<li><strong>Legal basis:</strong> the account holder's request and consent, Art. 6(1)(a) and (b) GDPR.</li>
+<li><strong>You control your data.</strong> You decide which accounts to connect, what is kept and when it is deleted. When you use Mascot Hero for your own private finances, this is your personal use of your own data.</li>
+<li><strong>We are the developer of the software, not a recipient of your data.</strong> We have no access to your Mac, your Enable Banking application or your bank data.</li>
+<li><strong>Enable Banking Oy</strong> (Finland) is a licensed account information service provider supervised by the Finnish Financial Supervisory Authority. It processes your data to provide its service under its own terms and privacy policy (<a href="https://enablebanking.com/">enablebanking.com</a>).</li>
 </ul>
 
-<h2>4. AI reports</h2>
-<p>When the hero prepares a report (for example "how much did I spend on groceries this month"), the request is answered by the AI model the user has connected (for example Anthropic's Claude, or a model running locally on the Mac).</p>
+<h2>3. Bank account information</h2>
 <ul>
-<li>Only the data needed for the report is sent: <strong>amounts, currencies, dates and spending categories</strong>.</li>
-<li><strong>IBANs, account numbers, account holder names and counterparty names are not sent.</strong></li>
-<li>For a cloud model this happens under the user's own agreement with the provider and its privacy policy (for Anthropic: <a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>).</li>
-</ul>
-<p>Even without names, transaction data can be sensitive (it may reveal, for example, health or religion). It is used only for the user's own reports.</p>
-
-<h2>5. Other data on the Mac</h2>
-<p>Settings, conversation history and tasks are stored locally on the Mac. If the user talks to the hero, speech recognition and the hero's voice run on the Mac by default. Requests to the assistant go to the AI provider the user has connected.</p>
-
-<h2>6. How long data is kept, and deletion</h2>
-<ul>
-<li>Bank data stays on the Mac until the user deletes it, which can be done at any time by deleting the app's data folder. On request to the contact address, the developer deletes it.</li>
-<li>Ending or withdrawing the consent stops any further access.</li>
-<li>Emails to the contact address are kept only as long as needed to answer them.</li>
+<li><strong>Read-only.</strong> Only account information (AIS) is used. Mascot Hero cannot make payments or change anything in your accounts.</li>
+<li><strong>Consent.</strong> Access starts only after you sign in at your bank and confirm the consent there. It is limited in time (usually 180 days) and you can withdraw it at any time at your bank or at Enable Banking.</li>
+<li><strong>What is retrieved:</strong> accounts, balances and transactions (date, amount, currency, booking text, counterparty name and IBAN as provided by the bank).</li>
+<li><strong>Where it is stored:</strong> in the Mascot Hero data folder on your Mac. Your Enable Banking key also stays on your Mac.</li>
+<li><strong>Purpose:</strong> showing you your balances and transactions and preparing spending overviews for you.</li>
 </ul>
 
-<h2>7. This website</h2>
-<p>These pages are hosted on <strong>GitHub Pages</strong> (GitHub, Inc., USA). GitHub processes technical data such as your IP address to deliver the pages and keep them secure (Art. 6(1)(f) GDPR), under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. This site sets no cookies and uses no analytics.</p>
+<h2>4. AI models and reports</h2>
+<p>When the hero prepares a report for you (for example "how much did I spend on groceries this month"), it uses the AI model you have chosen in Mascot Hero:</p>
+<ul>
+<li>a <strong>local model</strong> on your Mac (for example through Ollama): nothing leaves your Mac; or</li>
+<li>a <strong>cloud AI provider you connected with your own account</strong>, for example Anthropic (Claude, through Claude Code). In this case that provider <strong>does receive</strong> the data of the report and processes it under your agreement with it and its privacy policy (for Anthropic: <a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>). It is not sent through us.</li>
+</ul>
+<p>For reports, Mascot Hero sends only <strong>amounts, currencies, dates and spending categories</strong>. <strong>IBANs, account numbers, account holder names and counterparty names are not sent.</strong> Even so, spending data can be sensitive (it may hint at health or religion, for example); choose a local model if you do not want it to leave your Mac.</p>
 
-<h2>8. Transfers outside the EU</h2>
-<p>Some providers mentioned above (for example Anthropic and GitHub) may process data in the USA. Such transfers rely on the EU–US Data Privacy Framework or the EU Standard Contractual Clauses, as provided by these companies.</p>
+<h2>5. Other data on your Mac</h2>
+<p>Settings, conversation history and tasks are stored locally on your Mac. By default, speech recognition and the hero's voice run on the Mac. Requests to the assistant go to the AI provider you connected, as in section 4.</p>
 
-<h2>9. Your rights</h2>
-<p>Under the GDPR you have the right to access your data (Art. 15), to have it corrected (Art. 16) or erased (Art. 17), to restrict processing (Art. 18), to data portability (Art. 20), to object (Art. 21) and to withdraw consent at any time with effect for the future (Art. 7(3)). Write to <a href="mailto:krv.name@gmail.com">krv.name@gmail.com</a>. You may also complain to a data protection supervisory authority, for example the one in your EU country of residence.</p>
+<h2>6. Deleting your data</h2>
+<ul>
+<li><strong>On your Mac:</strong> delete the Mascot Hero data folder (or the bank data in it). Since the data is only on your Mac, this removes it completely; we hold no copy.</li>
+<li><strong>Access:</strong> withdraw the consent at your bank or at Enable Banking, and delete your Enable Banking application if you no longer need it. No further data is retrieved after that.</li>
+<li><strong>Your AI provider:</strong> reports sent to a cloud provider are kept under its own rules; you can delete them there.</li>
+</ul>
 
-<h2>10. Changes</h2>
-<p>This policy will be updated when the processing changes; the date above shows the latest version. No automated decision-making with legal effects takes place.</p>
+<h2>7. Your rights under the GDPR</h2>
+<p>You have the right to access (Art. 15), correction (Art. 16), erasure (Art. 17), restriction (Art. 18), data portability (Art. 20), to object (Art. 21) and to withdraw consent at any time with effect for the future (Art. 7(3)). For data on your Mac you exercise these yourself, as described in section 6. For data held by Enable Banking, your bank or your AI provider, contact them. For anything that concerns us, write to <a href="mailto:krv.name@gmail.com">krv.name@gmail.com</a>. You may also complain to a data protection supervisory authority, for example the one in your EU country of residence.</p>
+
+<h2>8. The developer's own accounts</h2>
+<p>The developer, Vladimir Kirieiev, also uses Mascot Hero with his own Enable Banking application for his own bank accounts, for personal use and evaluation. In that case he is the account holder and the only person whose data is processed; the same rules apply: read-only, stored only on his Mac, only amounts and categories to the AI model.</p>
+
+<h2>9. If you write to us</h2>
+<p>Emails to the contact address are used only to answer you and are deleted when they are no longer needed.</p>
+
+<h2>10. This website</h2>
+<p>These pages are hosted on <strong>GitHub Pages</strong> (GitHub, Inc., USA). GitHub processes technical data such as your IP address to deliver the pages and keep them secure, under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. This site sets no cookies and uses no analytics. Transfers to US providers (GitHub, and AI providers you choose) rely on the EU–US Data Privacy Framework or the EU Standard Contractual Clauses, as provided by those companies.</p>
+
+<h2>11. Changes</h2>
+<p>This policy will be updated when Mascot Hero's handling of data changes; the date above shows the latest version.</p>
 
 <footer>Mascot Hero · Vladimir Kirieiev · <a href="mailto:krv.name@gmail.com">krv.name@gmail.com</a></footer>
 </body></html>
